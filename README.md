@@ -129,9 +129,71 @@ Through DOSBox Staging, DOSDeck is intended to launch:
 - `.COM` – DOS command programs
 - `.BAT` – DOS batch files
 
-## Screenshots
+## Gamepad and Keyboard Mapping
 
-Gameplay and application screenshots will be available in this repository.
+DOSDeck 1.1 is designed to make classic DOS games more accessible through customizable controller and keyboard mapping. Since many original DOS games were developed primarily for keyboard input, gamepad mapping allows players to enjoy retro games using modern USB controllers.
+
+### Game Mapping Features
+
+Using controller mapping, players can assign gamepad buttons to traditional DOS keyboard commands, including:
+
+- Directional movement.
+- Fire and attack.
+- Jump and crouch.
+- Run and sprint.
+- Weapon selection.
+- Menu navigation.
+- Enter and Escape commands.
+- Game-specific keyboard shortcuts.
+
+### Example Controller Layout
+
+| Gamepad Input | DOS Keyboard Command |
+|---|---|
+| D-Pad Up | Up Arrow |
+| D-Pad Down | Down Arrow |
+| D-Pad Left | Left Arrow |
+| D-Pad Right | Right Arrow |
+| Button A | Spacebar |
+| Button B | Left Ctrl |
+| Button X | Left Alt |
+| Button Y | Left Shift |
+| Left Shoulder | Q |
+| Right Shoulder | E |
+| Start | Enter |
+| Select | Escape |
+
+### Configuring Your Controller
+
+1. Connect your USB gamepad to your Mac.
+2. Launch DOSDeck.
+3. Select your DOS game.
+4. Open the controller mapping interface or DOSBox Staging keymapper.
+5. Assign controller buttons to the appropriate keyboard commands.
+6. Save your mapping configuration.
+7. Launch the game and test your controls.
+
+### Custom Game Controls
+
+Different DOS games use different keyboard layouts. Players can customize their controls to accommodate a variety of gaming genres, including:
+
+- First-person shooters.
+- Platformers.
+- Racing games.
+- Fighting games.
+- Arcade games.
+- Flight simulators.
+- Role-playing games.
+
+Controller mapping is particularly useful for classic titles such as DOOM, Wolfenstein 3D, Duke Nukem 3D, PowerSlave, Commander Keen and Jazz Jackrabbit.
+
+### Controller Compatibility
+
+DOSDeck utilizes DOSBox Staging's input capabilities to support compatible controllers, including generic USB gamepads and modern gaming controllers.
+
+Controller recognition and button assignments may vary depending on the hardware and emulator configuration.
+
+The goal of DOSDeck's mapping system is to provide a console-like gaming experience while maintaining the flexibility of traditional DOS keyboard controls.
 
 ## Technology
 
