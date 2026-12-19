@@ -151,7 +151,6 @@ DOSDeck is designed to reduce the complexity of traditional DOS emulator configu
 
 Potential features for future versions include:
 
-- Integrated USB gamepad mapping.
 - Custom keyboard profiles.
 - Game library management.
 - Game cover artwork.
