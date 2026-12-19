@@ -1,3 +1,4 @@
+<img width="643" height="506" alt="DD Game Mapping" src="https://github.com/user-attachments/assets/97df08de-1d54-492f-891e-e6c21041b5b7" />
 # DOSDeck 1.1 – Mac M1 Edition
 
 ### A modern DOS gaming launcher for Apple Silicon
@@ -13,6 +14,7 @@ Designed with retro gaming enthusiasts in mind, DOSDeck combines the simplicity 
 # Screenshots
 <img width="903" height="527" alt="Dosdeck" src="https://github.com/user-attachments/assets/b20e9bdd-a455-4153-81c0-6f4501386c3d" />
 <img width="909" height="539" alt="Epic Pinball" src="https://github.com/user-attachments/assets/9ecba690-a47d-4425-aeff-16723a1f0d7f" />
+<img width="643" height="506" alt="DD Game Mapping" src="https://github.com/user-attachments/assets/e4262ee8-c412-40db-a784-872b24b3c790" />
 
 ## Features
 
