@@ -1,4 +1,4 @@
-<img width="643" height="506" alt="DD Game Mapping" src="https://github.com/user-attachments/assets/97df08de-1d54-492f-891e-e6c21041b5b7" />
+
 # DOSDeck 1.1 – Mac M1 Edition
 
 ### A modern DOS gaming launcher for Apple Silicon
