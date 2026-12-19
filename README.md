@@ -100,10 +100,10 @@ DOSDeck is intended for use with classic DOS titles such as:
 - DOOM II
 - Wolfenstein 3D
 - Duke Nukem 3D
-- PowerSlave
-- Rise of the Triad
-- Shadow Warrior
-- Blood
+- Epic Pinball
+- Duke Nukem 2
+- Extreme Pinball
+- Dangerous Dave
 - Quake
 - Heretic
 - Hexen
