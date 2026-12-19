@@ -10,6 +10,10 @@ DOSDeck is a standalone macOS frontend designed to make playing classic MS-DOS g
 
 Designed with retro gaming enthusiasts in mind, DOSDeck combines the simplicity of a modern application with the flexibility of traditional DOS emulation.
 
+# Screenshots
+<img width="903" height="527" alt="Dosdeck" src="https://github.com/user-attachments/assets/b20e9bdd-a455-4153-81c0-6f4501386c3d" />
+<img width="909" height="539" alt="Epic Pinball" src="https://github.com/user-attachments/assets/9ecba690-a47d-4425-aeff-16723a1f0d7f" />
+
 ## Features
 
 - Native Apple Silicon ARM64 frontend.
